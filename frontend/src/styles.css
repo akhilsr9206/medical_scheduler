@@ -1,0 +1,155 @@
+/* frontend/src/styles.css */
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: #f1f1f1;
+  color: #222;
+}
+
+.container {
+  max-width: 1300px;
+  margin: 20px auto;
+  padding: 10px 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+/* Form horizontally aligned like your screenshot */
+.patient-form {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.patient-form input[type="text"],
+.patient-form select,
+.patient-form input[type="time"] {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  min-width: 160px;
+}
+.patient-form button {
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.form-message {
+  width: 100%;
+  text-align: center;
+  color: #1b86ff;
+  margin-top: 6px;
+}
+
+/* Graph layout - department big rounded box like screenshot */
+.graph-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Each department is a big rounded box */
+.department-column {
+  background: #fff;
+  border-radius: 8px;
+  padding: 18px;
+  border: 1px solid #e0e0e0;
+}
+
+/* Doctor row inside department - three columns per row on wide screens */
+.doctor-row {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+/* Each doctor card */
+.doctor-card {
+  background: #fafafa;
+  border-radius: 8px;
+  padding: 12px;
+  min-width: 260px;
+  flex: 1 1 300px;
+  border: 1px solid #ececec;
+}
+
+.doctor-card h4 {
+  margin: 0 0 8px 0;
+}
+
+.duty-time {
+  font-size: 0.85rem;
+  color: #666;
+  margin-left: 8px;
+}
+
+/* Slot styling, one per line, full width like screenshot */
+.slots {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.slot {
+  background: #ffecec;
+  border: 1px solid #ffd0d0;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.slot strong {
+  margin-right: 8px;
+}
+
+/* Emergency: bright red */
+.slot.emergency {
+  background: #ff4d4d;
+  color: white;
+  border-color: #ff1a1a;
+  font-weight: 700;
+}
+
+/* Occupied normal */
+.slot.occupied {
+  background: #ffdfe0;
+  color: #4a2a2a;
+}
+
+/* Logs */
+.logs {
+  margin-top: 22px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 12px;
+  border: 1px solid #e6e6e6;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.log {
+  font-family: monospace;
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+.react-flow__node {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+/* ensure the MiniMap does not clip */
+.react-flow__minimap {
+  border-radius: 6px;
+}
+
+/* highlight animation smoothing */
+.viz-highlight {
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
